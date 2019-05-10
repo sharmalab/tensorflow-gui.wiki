@@ -1,0 +1,1 @@
+Get to know the structure of the project.
