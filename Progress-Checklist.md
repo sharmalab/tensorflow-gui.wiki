@@ -6,4 +6,4 @@ List of the tasks which are completed or remaining.
 - [ ] Development of existing architecture using GUI and testing
 - [ ] Testing on the already Trained models
 - [ ] Loading and Saving of trained models from GUI
-- [ ] Created Projects List in GUI
+- [x] Projects List in GUI
