@@ -6,7 +6,7 @@
 - made navigation between next pages better.
 - auto creation of separate folder for project and info file for the project with project name, details and creation time.
 - made tensorboard logs folder location to the opened project folder
-- added auto update of project name and project details in all modules with opened project name and project details.
+- added auto update of project name and project details in all modules header with opened project name and project details.
 
 ### Week 2 ( 3 June - 9 June )
-todo
+- created project settings page where projects details can be seen and updated. Delete option in project settings page.
