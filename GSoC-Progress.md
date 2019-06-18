@@ -13,3 +13,8 @@
 - changed the UI of the project settings page.
 - decided the structure for saving the project graph and project code.
 - added necessary new properties to graph object for saving and loading the graph.
+
+### Week 3 ( 10 June - 16 June )
+- implemented saving function for the graph of the model in the json file.
+- implemented loading function for the graph of an already created project.
+- added save button for the graph of models.
