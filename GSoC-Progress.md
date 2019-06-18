@@ -6,8 +6,10 @@
 - made navigation between next pages better.
 - auto creation of separate folder for project and info file for the project with project name, details and creation time.
 - made tensorboard logs folder location to the opened project folder
-- added auto update of project name and project details in all modules header with opened project name and project details.
+- added auto update of project name and project details in all modules header with the opened project name and project details.
 
 ### Week 2 ( 3 June - 9 June )
-- created project settings page where projects details can be seen. Delete option in project settings page.
+- created project settings page where projects details can be seen. Delete option in the project settings page.
 - changed the UI of the project settings page.
+- decided the structure for saving the project graph and project code.
+- added necessary new properties to graph object for saving and loading the graph.
