@@ -9,4 +9,5 @@
 - added auto update of project name and project details in all modules header with opened project name and project details.
 
 ### Week 2 ( 3 June - 9 June )
-- created project settings page where projects details can be seen and updated. Delete option in project settings page.
+- created project settings page where projects details can be seen. Delete option in project settings page.
+- changed the UI of the project settings page.
