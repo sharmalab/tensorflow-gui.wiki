@@ -18,3 +18,4 @@
 - implemented saving function for the graph of the model in the json file.
 - implemented loading function for the graph of an already created project.
 - added save button for the graph of models.
+- open project can be closed now from draw and training modules. After closing project, user module which contains list of all created project, would load automatically.
