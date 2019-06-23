@@ -22,3 +22,9 @@
 
 ### Week 4 ( 17 June - 23 June )
 - added two option to open the project. 1 - open project directly in the code editor, 2 - open project in the graph editor.
+- added a notification on the user page, if the user has not created any projects.
+- changed location of created python file to the project folder location.
+- added save button in the code editor.
+
+
+
