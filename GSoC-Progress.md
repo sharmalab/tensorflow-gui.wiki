@@ -15,9 +15,10 @@
 - added necessary new properties to graph object for saving and loading the graph.
 
 ### Week 3 ( 10 June - 16 June )
-- implemented saving function for the graph of the model in the json file.
+- implemented saving function for the graph of the model in the JSON file.
 - implemented loading function for the graph of an already created project.
 - added save button for the graph of models.
-- open project can be closed now from draw and training modules. After closing project, user module which contains list of all created project, would load automatically.
+- open project can be closed now from draw and training modules. After closing the project, user module which contains a list of all created project would load automatically.
 
 ### Week 4 ( 17 June - 23 June )
+- added two option to open the project. 1 - open project directly in the code editor, 2 - open project in the graph editor.
