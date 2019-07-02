@@ -26,5 +26,9 @@
 - changed location of created python file to the project folder location.
 - added save button in the code editor.
 
+### Week 5 ( 24 June - 30 June )
+- initialized a new page for user settings where user can set the path for the project directory and some other useful settings.
+- implemented option to change the project directory.
+- added new config folder and files for saving user's preferences.
 
 
