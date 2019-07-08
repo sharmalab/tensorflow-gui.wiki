@@ -31,4 +31,13 @@
 - implemented option to change the project directory.
 - added new config folder and files for saving user's preferences.
 
+### Week 6 (1 July - 7 July)
+- added new control bar in the training page. Training can be stopped using the "Stop Training" button. added Back button in the control bar.
+- removed user name, user photo, and user email from the user page.
+- added a default example graph in the newly created projects.
+- added auto-creation of all config for the project on creating the project.
+- fixed bugs
+- projects can now be opened in code editor directly.
+- added auto-refresh of tensorboard after every 8 seconds.
+
 
