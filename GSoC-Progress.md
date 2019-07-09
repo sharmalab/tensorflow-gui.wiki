@@ -40,4 +40,13 @@
 - projects can now be opened in code editor directly.
 - added auto-refresh of tensorboard after every 8 seconds.
 
+### Week 7 (8 July - 14 July)
+
+============== **Todo** ==============
+
+- Add function for loading videos
+- Add function for loading audios
+- Create examples on both newly created functions
+
+=====================================
 
