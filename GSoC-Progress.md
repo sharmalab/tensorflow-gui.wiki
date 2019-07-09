@@ -43,10 +43,10 @@
 ### Week 7 (8 July - 14 July)
 
 ============== **Todo** ==============
-
+- Add function for rotating images
+- Add function for scaling images
 - Add function for loading videos
-- Add function for loading audios
-- Create examples on both newly created functions
+- Create examples on newly created functions
 
 =====================================
 
