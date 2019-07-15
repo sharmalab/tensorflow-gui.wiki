@@ -50,3 +50,9 @@
 
 =====================================
 
+### Week 8 (15 July - 21 July)
+- add default complete example code in new projects.
+- add an option to move control bar on the training page.
+
+
+
