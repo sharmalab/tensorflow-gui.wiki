@@ -1,1 +1,0 @@
-Instructions for setting up tensorflow-GUI in your system.
