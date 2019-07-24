@@ -41,13 +41,14 @@
 - added auto-refresh of tensorboard after every 8 seconds.
 
 ### Week 7 (8 July - 14 July)
-- Add function for rotating images
-- Add function for scaling images
-- Create examples on newly created functions
+- Added function for rotating images
+- Added function for scaling images
+- Created examples on newly created functions
 
 ### Week 8 (15 July - 21 July)
-- add default complete example code in new projects.
-- add an option to move control bar on the training page.
+- Added default complete example code in new projects.
+- Added an option to move control bar on the training page.
+- Added a floating button to create a new custom node in which a user can add his own function and use it.
 
 
 
