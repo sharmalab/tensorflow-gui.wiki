@@ -41,14 +41,9 @@
 - added auto-refresh of tensorboard after every 8 seconds.
 
 ### Week 7 (8 July - 14 July)
-
-============== **Todo** ==============
 - Add function for rotating images
 - Add function for scaling images
-- Add function for loading videos
 - Create examples on newly created functions
-
-=====================================
 
 ### Week 8 (15 July - 21 July)
 - add default complete example code in new projects.
