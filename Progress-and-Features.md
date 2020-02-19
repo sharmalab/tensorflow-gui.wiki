@@ -1,3 +1,5 @@
+## Progress
+
 - [x] training of models
 - [ ] testing of models
 - [ ] saving and loading of saved models
@@ -16,3 +18,7 @@
 - [x] integration of tensorboard to view training or testing progress 
 - [x] projects viewer
 - [ ] replace konvajs library (which handles visualization of nodes in node editor)
+
+## Features
+
+-- TODO --
